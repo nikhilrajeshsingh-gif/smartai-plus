@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+study.db
+users.json
+*.sqlite
+*.sqlite3
+.venv/
+venv/
+node_modules/
+.vercel/
+.DS_Store
